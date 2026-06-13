@@ -1,2 +1,2 @@
 # Quiz_hacker
- Um pequeno quiz sobre hacking e programação feito pot um iniciante, primeiro projeto feito pot mim.
+ Um pequeno quiz sobre hacking e programação feito por um iniciante.(primeiro projeto feito por mim.)
